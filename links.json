@@ -1,0 +1,17 @@
+{
+ "version": "1",
+ "updated": "2026-12-20",
+ "links": {
+  "roya_base": "https://www.roya.tv",
+  "roya_ticket": "https://ticket.roya-tv.com/api/v5/fastchannel/{id}?device_type=1",
+  "rotana_base": "https://rotana.net",
+  "rotana_embed": "https://embed.hibridstreaming.com",
+  "jazeera_base": "https://www.aljazeera.net",
+  "jazeera_aja": "https://live-hls-web-aja-gcp.thehlive.com/AJA/index.m3u8",
+  "jazeera_ajnow": "https://live-hls-web-aja2-ll-gcp.thehlive.com/AJA2/index.m3u8",
+  "jazeera_ajm": "https://live-hls-web-ajm-ll-bp.thehlive.com/AJM/index.m3u8",
+  "jazeera_ajd": "https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/index.m3u8",
+  "shahid_base": "https://shahid.mbc.net",
+  "shahid_playout": "https://api3.shahid.net/proxy/v2.1/playout/new/url/{id}?outputParameter=vmap"
+ }
+}

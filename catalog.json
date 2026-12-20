@@ -1,0 +1,51 @@
+{
+ "updated": "2026-12-20",
+ "apps": {
+  "cinemakadripro": {
+   "name": "CinemaKadripro",
+   "version": "0.55.0",
+   "package": "CinemaKadripro",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.0_all.ipk.b64",
+   "sha256": "ca8523b44c4379228fe057ce266dbc8dd10860144826be3916f81130e4613b0b",
+   "notes": "مفتاح ترجمة مضمّن، نسخة كاملة مشفّرة، موقع تلقائي/يدوي للصلاة والطقس، تحديث روابط، مركز تطبيقات قادري",
+   "size": 1286516
+  },
+  "multiportalkadripro": {
+   "name": "MultiPortalKadripro",
+   "version": "2.9.4",
+   "package": "MultiPortalPlayer",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/MultiPortalKadripro_2.9.4_all.ipk.b64",
+   "sha256": "e39515f739152ec8db58f0c409ce5a5960e9455cbd46733dee0b1934a6b13688",
+   "notes": "فحص تحديث ذاتي من كتالوج تطبيقات قادري مع تحقق بصمة وتأكيد",
+   "size": 356636
+  },
+  "kadrikeyboard": {
+   "name": "KadriKeyboard — لوحة مفاتيح قادري",
+   "version": "1.2.5",
+   "package": "enigma2-plugin-extensions-kadrikeyboard",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriKeyboard_1.2.5_all.ipk.b64",
+   "sha256": "f646f305ad345043ed58b286baa075a673b39488df496923938bc152dc7af23c",
+   "notes": "فحص تحديث ذاتي من كتالوج تطبيقات قادري مع تحقق بصمة وتأكيد",
+   "size": 182802
+  },
+  "kadriprovault": {
+   "name": "Kadripro IPK Vault — خزنة قادري",
+   "version": "0.5.1",
+   "package": "enigma2-plugin-extensions-kadriprovault",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriproIPKVault_0.5.1_all.ipk.b64",
+   "sha256": "23ec611bde14105472beca2229d0ed34ad38fe8b3d8dd798825d699c220d158a",
+   "notes": "فحص تحديث ذاتي من كتالوج تطبيقات قادري مع تحقق بصمة وتأكيد",
+   "size": 27740
+  },
+  "m3uchecker": {
+   "name": "M3UChecker (Android)",
+   "version": "1.2",
+   "package": "com.kadri.m3uchecker",
+   "type": "android",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/M3UChecker_1.2.apk.b64",
+   "sha256": "eb4f61cceeeb41e8238c82d0c3b2ee2c6b4e043ae89891b6b2880c6111831717",
+   "notes": "فاحص قوائم M3U لأندرويد — حزمة APK مرمّزة base64، فكّها قبل التثبيت",
+   "size": 130353
+  }
+ }
+}
