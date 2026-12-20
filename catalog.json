@@ -30,12 +30,12 @@
     },
     "kadriprovault": {
       "name": "Kadripro IPK Vault — خزنة قادري",
-      "version": "0.5.1",
+      "version": "0.6.6",
       "package": "enigma2-plugin-extensions-kadriprovault",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriproIPKVault_0.5.1_all.ipk.b64",
-      "sha256": "23ec611bde14105472beca2229d0ed34ad38fe8b3d8dd798825d699c220d158a",
-      "notes": "فحص تحديث ذاتي من كتالوج تطبيقات قادري مع تحقق بصمة وتأكيد",
-      "size": 27740
+      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriproIPKVault_0.6.6_all.ipk.b64",
+      "sha256": "4ddd0a3ce0dd647cf36091fc133cb10d759c10a38fad7f91570af25837108fc2",
+      "notes": "ست بطاقات مؤطرة، التثبيت من إصدارات قادري، مساعدة أوضح، أيقونات كاملة، حول بمعلومات المطور",
+      "size": 34430
     },
     "m3uchecker": {
       "name": "M3UChecker (Android)",
