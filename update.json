@@ -1,6 +1,6 @@
 {
- "version": "0.55.0",
- "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.0_all.ipk.b64",
- "sha256": "5beddaee2f108f4f02495fc1a399a248ebf9a08f753cc21b79d0165324da104c",
- "notes": "مفتاح ترجمة مضمّن، نسخة كاملة مشفّرة، موقع تلقائي/يدوي للصلاة والطقس، تحديث روابط، مركز تطبيقات قادري"
+ "version": "0.55.1",
+ "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.1_all.ipk.b64",
+ "sha256": "16e4b406729847b9b0dbab57374dd3d9ee04b1ff9d5f8245920061c375195115",
+ "notes": "لوحة قادري 1.2.6: المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد"
 }
