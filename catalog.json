@@ -49,12 +49,12 @@
     },
     "keyboard_kadripro": {
       "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "package": "com.kadripro.keyboard",
       "type": "android",
-      "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.3.5.apk.b64",
-      "sha256": "7d3d977fca7a5d0228a4cda181d3817826dd4d6c7e3b3f84d00778b83b164b14",
-      "notes": "لوحة عربي/فرنسي AZERTY/إنجليزي للهاتف والتلفاز: ميكروفون منتظر بحساسية قصوى، اقتراحات تتعلّم، حافظة قابلة للتحرير، QR هاتف، تحديث ذاتي من إصدارات قادري",
+      "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.3.6.apk.b64",
+      "sha256": "1269364a4855f6f191b9b6f9d4e41b69dfdaac57e99b876d42778ba43cd5e503",
+      "notes": "زر «فحص التحديث» ظاهر أعلى تبويب عام وفي تبويب حول وبند Update في قائمة Tools، والتبويبات الستة ظاهرة كلها؛ لوحة عربي/فرنسي AZERTY/إنجليزي للهاتف والتلفاز مع ميكروفون منتظر وQR وتحديث ذاتي",
       "size": 324227
     }
   }
