@@ -3,12 +3,12 @@
  "apps": {
   "cinemakadripro": {
    "name": "CinemaKadripro",
-   "version": "0.55.1",
+   "version": "0.55.2",
    "package": "CinemaKadripro",
-   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.1_all.ipk.b64",
-   "sha256": "16e4b406729847b9b0dbab57374dd3d9ee04b1ff9d5f8245920061c375195115",
-   "notes": "لوحة قادري 1.2.6: المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد",
-   "size": 1296814
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.2_all.ipk.b64",
+   "sha256": "a65b62b27b328fdd13fb166136697cdcacd894c1c7a1625e16916ac9464bfe48",
+   "notes": "عنوان الفيلم/الحلقة/القناة بخط كبير واضح في شريط معلومات المشغّل، دون إظهار مضيف",
+   "size": 1297752
   },
   "multiportalkadripro": {
    "name": "MultiPortalKadripro",

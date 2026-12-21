@@ -8,7 +8,7 @@
 
 | التطبيق | الإصدار | الحزمة |
 |---|---|---|
-| CinemaKadripro | 0.55.1 | [`packages/CinemaKadripro_0.55.1_all.ipk.b64`](packages/CinemaKadripro_0.55.1_all.ipk.b64) |
+| CinemaKadripro | 0.55.2 | [`packages/CinemaKadripro_0.55.2_all.ipk.b64`](packages/CinemaKadripro_0.55.2_all.ipk.b64) |
 | MultiPortalKadripro | 2.9.6 | [`packages/MultiPortalKadripro_2.9.6_all.ipk.b64`](packages/MultiPortalKadripro_2.9.6_all.ipk.b64) |
 | KadriKeyboard — لوحة مفاتيح قادري | 1.2.6 | [`packages/KadriKeyboard_1.2.6_all.ipk.b64`](packages/KadriKeyboard_1.2.6_all.ipk.b64) |
 | Kadripro IPK Vault — خزنة قادري | 0.6.6 | [`packages/KadriproIPKVault_0.6.6_all.ipk.b64`](packages/KadriproIPKVault_0.6.6_all.ipk.b64) |
