@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "apps": {
     "cinemakadripro": {
       "name": "CinemaKadripro",
@@ -46,6 +46,16 @@
       "sha256": "eb4f61cceeeb41e8238c82d0c3b2ee2c6b4e043ae89891b6b2880c6111831717",
       "notes": "فاحص قوائم M3U لأندرويد — حزمة APK مرمّزة base64، فكّها قبل التثبيت",
       "size": 130353
+    },
+    "keyboard_kadripro": {
+      "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
+      "version": "0.3.5",
+      "package": "com.kadripro.keyboard",
+      "type": "android",
+      "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.3.5.apk.b64",
+      "sha256": "7d3d977fca7a5d0228a4cda181d3817826dd4d6c7e3b3f84d00778b83b164b14",
+      "notes": "لوحة عربي/فرنسي AZERTY/إنجليزي للهاتف والتلفاز: ميكروفون منتظر بحساسية قصوى، اقتراحات تتعلّم، حافظة قابلة للتحرير، QR هاتف، تحديث ذاتي من إصدارات قادري",
+      "size": 324227
     }
   }
 }
