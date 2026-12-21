@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-21",
-  "apps": {
-    "cinemakadripro": {
-      "name": "CinemaKadripro",
-      "version": "0.55.1",
-      "package": "CinemaKadripro",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.1_all.ipk.b64",
-      "sha256": "16e4b406729847b9b0dbab57374dd3d9ee04b1ff9d5f8245920061c375195115",
-      "notes": "لوحة قادري 1.2.6: المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد",
-      "size": 1296814
-    },
-    "multiportalkadripro": {
-      "name": "MultiPortalKadripro",
-      "version": "2.9.6",
-      "package": "MultiPortalPlayer",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/MultiPortalKadripro_2.9.6_all.ipk.b64",
-      "sha256": "f98299b417e92aea814fc4f83676c79a74f20d19f9e89c9ee209fc57b044fe19",
-      "notes": "لوحة قادري 1.2.6: المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد",
-      "size": 362568
-    },
-    "kadrikeyboard": {
-      "name": "KadriKeyboard — لوحة مفاتيح قادري",
-      "version": "1.2.6",
-      "package": "enigma2-plugin-extensions-kadrikeyboard",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriKeyboard_1.2.6_all.ipk.b64",
-      "sha256": "6bba0a7c3889895b2773a5d8f8d71bfd8d6851d8e84785c5740cc8589e844aa8",
-      "notes": "المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد ومسح الكل بتأكيد",
-      "size": 184866
-    },
-    "kadriprovault": {
-      "name": "Kadripro IPK Vault — خزنة قادري",
-      "version": "0.6.6",
-      "package": "enigma2-plugin-extensions-kadriprovault",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriproIPKVault_0.6.6_all.ipk.b64",
-      "sha256": "4ddd0a3ce0dd647cf36091fc133cb10d759c10a38fad7f91570af25837108fc2",
-      "notes": "ست بطاقات مؤطرة، التثبيت من إصدارات قادري، مساعدة أوضح، أيقونات كاملة، حول بمعلومات المطور",
-      "size": 34430
-    },
-    "m3uchecker": {
-      "name": "M3UChecker (Android)",
-      "version": "1.2",
-      "package": "com.kadri.m3uchecker",
-      "type": "android",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/M3UChecker_1.2.apk.b64",
-      "sha256": "eb4f61cceeeb41e8238c82d0c3b2ee2c6b4e043ae89891b6b2880c6111831717",
-      "notes": "فاحص قوائم M3U لأندرويد — حزمة APK مرمّزة base64، فكّها قبل التثبيت",
-      "size": 130353
-    },
-    "keyboard_kadripro": {
-      "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
-      "version": "0.3.8",
-      "package": "com.kadripro.keyboard",
-      "type": "android",
-      "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.3.8.apk.b64",
-      "sha256": "196138ff8b936ed2746bc0db3827042e2f82116313e7f3429c885a2f093c338a",
-      "notes": "صف الأسهم أعلى الأرقام، QR في Tools على الهاتف وبارز على التلفاز، إعدادات نظيفة بلا تكرار، أيقونة جديدة بتلميح QR؛ لوحة عربي/فرنسي AZERTY/إنجليزي للهاتف والتلفاز مع ميكروفون منتظر وتحديث ذاتي",
-      "size": 373379
-    }
+ "updated": "2026-12-21",
+ "apps": {
+  "cinemakadripro": {
+   "name": "CinemaKadripro",
+   "version": "0.55.1",
+   "package": "CinemaKadripro",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.1_all.ipk.b64",
+   "sha256": "16e4b406729847b9b0dbab57374dd3d9ee04b1ff9d5f8245920061c375195115",
+   "notes": "لوحة قادري 1.2.6: المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد",
+   "size": 1296814
+  },
+  "multiportalkadripro": {
+   "name": "MultiPortalKadripro",
+   "version": "2.9.6",
+   "package": "MultiPortalPlayer",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/MultiPortalKadripro_2.9.6_all.ipk.b64",
+   "sha256": "f98299b417e92aea814fc4f83676c79a74f20d19f9e89c9ee209fc57b044fe19",
+   "notes": "لوحة قادري 1.2.6: المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد",
+   "size": 362568
+  },
+  "kadrikeyboard": {
+   "name": "KadriKeyboard — لوحة مفاتيح قادري",
+   "version": "1.2.6",
+   "package": "enigma2-plugin-extensions-kadrikeyboard",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriKeyboard_1.2.6_all.ipk.b64",
+   "sha256": "6bba0a7c3889895b2773a5d8f8d71bfd8d6851d8e84785c5740cc8589e844aa8",
+   "notes": "المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد ومسح الكل بتأكيد",
+   "size": 184866
+  },
+  "kadriprovault": {
+   "name": "Kadripro IPK Vault — خزنة قادري",
+   "version": "0.6.6",
+   "package": "enigma2-plugin-extensions-kadriprovault",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriproIPKVault_0.6.6_all.ipk.b64",
+   "sha256": "4ddd0a3ce0dd647cf36091fc133cb10d759c10a38fad7f91570af25837108fc2",
+   "notes": "ست بطاقات مؤطرة، التثبيت من إصدارات قادري، مساعدة أوضح، أيقونات كاملة، حول بمعلومات المطور",
+   "size": 34430
+  },
+  "m3uchecker": {
+   "name": "M3UChecker (Android)",
+   "version": "1.2",
+   "package": "com.kadri.m3uchecker",
+   "type": "android",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/M3UChecker_1.2.apk.b64",
+   "sha256": "eb4f61cceeeb41e8238c82d0c3b2ee2c6b4e043ae89891b6b2880c6111831717",
+   "notes": "فاحص قوائم M3U لأندرويد — حزمة APK مرمّزة base64، فكّها قبل التثبيت",
+   "size": 130353
+  },
+  "keyboard_kadripro": {
+   "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
+   "version": "0.4.4",
+   "package": "com.kadripro.keyboard",
+   "type": "android",
+   "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.4.apk.b64",
+   "sha256": "fcd768494f8df685f5cca914e342169d0948e54e0818400bb27b4695e4028770",
+   "notes": "ترجمة عكسية من وإلى بين العربية والفرنسية والإنجليزية، لغة ميكروفون بالضغط المطوّل برموز AR/FR/EN، واجهة ثلاث لغات، أرقام عربية اختيارية، إعدادات منسدلة منظمة، إطار حروف رقيق، منع تعتيم خلفية التطبيق؛ لوحة للهاتف والتلفاز مع QR وتحديث ذاتي",
+   "size": 397955
   }
+ }
 }
