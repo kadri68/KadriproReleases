@@ -49,13 +49,13 @@
   },
   "keyboard_kadripro": {
    "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
-   "version": "0.4.4",
+   "version": "0.4.10",
    "package": "com.kadripro.keyboard",
    "type": "android",
-   "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.4.apk.b64",
-   "sha256": "fcd768494f8df685f5cca914e342169d0948e54e0818400bb27b4695e4028770",
-   "notes": "ترجمة عكسية من وإلى بين العربية والفرنسية والإنجليزية، لغة ميكروفون بالضغط المطوّل برموز AR/FR/EN، واجهة ثلاث لغات، أرقام عربية اختيارية، إعدادات منسدلة منظمة، إطار حروف رقيق، منع تعتيم خلفية التطبيق؛ لوحة للهاتف والتلفاز مع QR وتحديث ذاتي",
-   "size": 397955
+   "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.10.apk.b64",
+   "sha256": "eca34350e3f76a6a250d5f79b334797002325a5d8540f0422dd332f0fd63584c",
+   "notes": "تلفاز مجرّب على Cristor Google TV: اللوحة تظهر وتُفعّل وتُختار افتراضية، QR يصل نص الهاتف حياً، Tools زرّان «رموز» و«قائمة» بنقرة ريموت واحدة، إطالة OK لبدائل الحروف والحذف المتكرر، رجوع يغلق الطبقة ثم اللوحة دون تجمّد الشاشة؛ ومعها ترجمة من وإلى وواجهة ثلاث لغات وتحديث ذاتي",
+   "size": 406147
   }
  }
 }
