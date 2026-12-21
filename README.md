@@ -8,11 +8,12 @@
 
 | التطبيق | الإصدار | الحزمة |
 |---|---|---|
-| CinemaKadripro | 0.55.0 | `packages/CinemaKadripro_0.55.0_all.ipk.b64` |
-| MultiPortalKadripro | 2.9.4 | `packages/MultiPortalKadripro_2.9.4_all.ipk.b64` |
-| KadriKeyboard — لوحة مفاتيح قادري | 1.2.5 | `packages/KadriKeyboard_1.2.5_all.ipk.b64` |
-| Kadripro IPK Vault — خزنة قادري | 0.5.1 | `packages/KadriproIPKVault_0.5.1_all.ipk.b64` |
-| M3UChecker (Android) | 1.2 | `packages/M3UChecker_1.2.apk.b64` |
+| CinemaKadripro | 0.55.1 | [`packages/CinemaKadripro_0.55.1_all.ipk.b64`](packages/CinemaKadripro_0.55.1_all.ipk.b64) |
+| MultiPortalKadripro | 2.9.6 | [`packages/MultiPortalKadripro_2.9.6_all.ipk.b64`](packages/MultiPortalKadripro_2.9.6_all.ipk.b64) |
+| KadriKeyboard — لوحة مفاتيح قادري | 1.2.6 | [`packages/KadriKeyboard_1.2.6_all.ipk.b64`](packages/KadriKeyboard_1.2.6_all.ipk.b64) |
+| Kadripro IPK Vault — خزنة قادري | 0.6.6 | [`packages/KadriproIPKVault_0.6.6_all.ipk.b64`](packages/KadriproIPKVault_0.6.6_all.ipk.b64) |
+| M3UChecker (Android) | 1.2 | [`packages/M3UChecker_1.2.apk.b64`](packages/M3UChecker_1.2.apk.b64) |
+| keyboard_kadripro — لوحة مفاتيح قادري برو (Android) | 0.4.4 | [`packages/keyboard_kadripro_0.4.4.apk.b64`](packages/keyboard_kadripro_0.4.4.apk.b64) |
 
 ## ملفات الكتالوج
 
