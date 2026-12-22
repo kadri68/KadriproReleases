@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-21",
-  "apps": {
-    "cinemakadripro": {
-      "name": "CinemaKadripro",
-      "version": "0.55.2",
-      "package": "CinemaKadripro",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.2_all.ipk.b64",
-      "sha256": "a65b62b27b328fdd13fb166136697cdcacd894c1c7a1625e16916ac9464bfe48",
-      "notes": "عنوان الفيلم/الحلقة/القناة بخط كبير واضح في شريط معلومات المشغّل، دون إظهار مضيف",
-      "size": 1297752
-    },
-    "multiportalkadripro": {
-      "name": "MultiPortalKadripro",
-      "version": "2.9.6",
-      "package": "MultiPortalPlayer",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/MultiPortalKadripro_2.9.6_all.ipk.b64",
-      "sha256": "f98299b417e92aea814fc4f83676c79a74f20d19f9e89c9ee209fc57b044fe19",
-      "notes": "لوحة قادري 1.2.6: المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد",
-      "size": 362568
-    },
-    "kadrikeyboard": {
-      "name": "KadriKeyboard — لوحة مفاتيح قادري",
-      "version": "1.2.6",
-      "package": "enigma2-plugin-extensions-kadrikeyboard",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriKeyboard_1.2.6_all.ipk.b64",
-      "sha256": "6bba0a7c3889895b2773a5d8f8d71bfd8d6851d8e84785c5740cc8589e844aa8",
-      "notes": "المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد ومسح الكل بتأكيد",
-      "size": 184866
-    },
-    "kadriprovault": {
-      "name": "Kadripro IPK Vault — خزنة قادري",
-      "version": "0.6.6",
-      "package": "enigma2-plugin-extensions-kadriprovault",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriproIPKVault_0.6.6_all.ipk.b64",
-      "sha256": "4ddd0a3ce0dd647cf36091fc133cb10d759c10a38fad7f91570af25837108fc2",
-      "notes": "ست بطاقات مؤطرة، التثبيت من إصدارات قادري، مساعدة أوضح، أيقونات كاملة، حول بمعلومات المطور",
-      "size": 34430
-    },
-    "m3uchecker": {
-      "name": "M3UChecker (Android)",
-      "version": "1.3",
-      "package": "com.kadri.m3uchecker",
-      "type": "android",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/M3UChecker_1.3.apk.b64",
-      "sha256": "eaa0bc3e874f14d4dacd74a75b6488b5abeab62212f7ab8fe1313d036ec6b519",
-      "notes": "واجهة منظمة ببطاقات مرقمة وألوان قادري برو، إعدادات بنفس النسق، زر تشغيل بجانب الرابط العامل — حزمة APK مرمّزة base64، فكّها قبل التثبيت",
-      "size": 146888
-    },
-    "keyboard_kadripro": {
-      "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
-      "version": "0.4.10",
-      "package": "com.kadripro.keyboard",
-      "type": "android",
-      "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.10.apk.b64",
-      "sha256": "eca34350e3f76a6a250d5f79b334797002325a5d8540f0422dd332f0fd63584c",
-      "notes": "تلفاز مجرّب على Cristor Google TV: اللوحة تظهر وتُفعّل وتُختار افتراضية، QR يصل نص الهاتف حياً، Tools زرّان «رموز» و«قائمة» بنقرة ريموت واحدة، إطالة OK لبدائل الحروف والحذف المتكرر، رجوع يغلق الطبقة ثم اللوحة دون تجمّد الشاشة؛ ومعها ترجمة من وإلى وواجهة ثلاث لغات وتحديث ذاتي",
-      "size": 406147
-    }
+ "updated": "2026-12-22",
+ "apps": {
+  "cinemakadripro": {
+   "name": "CinemaKadripro",
+   "version": "0.55.2",
+   "package": "CinemaKadripro",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.2_all.ipk.b64",
+   "sha256": "a65b62b27b328fdd13fb166136697cdcacd894c1c7a1625e16916ac9464bfe48",
+   "notes": "عنوان الفيلم/الحلقة/القناة بخط كبير واضح في شريط معلومات المشغّل، دون إظهار مضيف",
+   "size": 1297752
+  },
+  "multiportalkadripro": {
+   "name": "MultiPortalKadripro",
+   "version": "2.9.6",
+   "package": "MultiPortalPlayer",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/MultiPortalKadripro_2.9.6_all.ipk.b64",
+   "sha256": "f98299b417e92aea814fc4f83676c79a74f20d19f9e89c9ee209fc57b044fe19",
+   "notes": "لوحة قادري 1.2.6: المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد",
+   "size": 362568
+  },
+  "kadrikeyboard": {
+   "name": "KadriKeyboard — لوحة مفاتيح قادري",
+   "version": "1.2.6",
+   "package": "enigma2-plugin-extensions-kadrikeyboard",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriKeyboard_1.2.6_all.ipk.b64",
+   "sha256": "6bba0a7c3889895b2773a5d8f8d71bfd8d6851d8e84785c5740cc8589e844aa8",
+   "notes": "المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد ومسح الكل بتأكيد",
+   "size": 184866
+  },
+  "kadriprovault": {
+   "name": "Kadripro IPK Vault — خزنة قادري",
+   "version": "0.6.6",
+   "package": "enigma2-plugin-extensions-kadriprovault",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriproIPKVault_0.6.6_all.ipk.b64",
+   "sha256": "4ddd0a3ce0dd647cf36091fc133cb10d759c10a38fad7f91570af25837108fc2",
+   "notes": "ست بطاقات مؤطرة، التثبيت من إصدارات قادري، مساعدة أوضح، أيقونات كاملة، حول بمعلومات المطور",
+   "size": 34430
+  },
+  "m3uchecker": {
+   "name": "M3UChecker (Android)",
+   "version": "1.3",
+   "package": "com.kadri.m3uchecker",
+   "type": "android",
+   "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/M3UChecker_1.3.apk.b64",
+   "sha256": "eaa0bc3e874f14d4dacd74a75b6488b5abeab62212f7ab8fe1313d036ec6b519",
+   "notes": "واجهة منظمة ببطاقات مرقمة وألوان قادري برو، إعدادات بنفس النسق، زر تشغيل بجانب الرابط العامل — حزمة APK مرمّزة base64، فكّها قبل التثبيت",
+   "size": 146888
+  },
+  "keyboard_kadripro": {
+   "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
+   "version": "0.4.14",
+   "package": "com.kadripro.keyboard",
+   "type": "android",
+   "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.14.apk.b64",
+   "sha256": "ad71fa579bfd1d5d5178a8a222d6eb7d415e39227b0e5b1144b41116b253d295",
+   "notes": "حذف مطوّل متسارع، إيقاف ميكروفون بعد 60 ثانية من آخر حرف مكتوب فعلاً، بحث داخل اللوحة في الإنترنت والتطبيقات والهاتف بميكروفون وترشيح صارم، سمة أسود حقيقي وأشكال مفاتيح، حافظة 200 بتمرير وسحب للحذف ولصق بالنقر الفعلي، شريط Tools أنحف في الأسفل تحت الصف العادي الكامل: قائمة يساراً وبحث وترجمة وإعدادات ورجوع",
+   "size": 422531
   }
+ }
 }
