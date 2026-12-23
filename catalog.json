@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "apps": {
   "cinemakadripro": {
    "name": "CinemaKadripro",
@@ -49,13 +49,13 @@
   },
   "keyboard_kadripro": {
    "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
-   "version": "0.4.14",
+   "version": "0.4.20",
    "package": "com.kadripro.keyboard",
    "type": "android",
-   "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.14.apk.b64",
-   "sha256": "ad71fa579bfd1d5d5178a8a222d6eb7d415e39227b0e5b1144b41116b253d295",
-   "notes": "حذف مطوّل متسارع، إيقاف ميكروفون بعد 60 ثانية من آخر حرف مكتوب فعلاً، بحث داخل اللوحة في الإنترنت والتطبيقات والهاتف بميكروفون وترشيح صارم، سمة أسود حقيقي وأشكال مفاتيح، حافظة 200 بتمرير وسحب للحذف ولصق بالنقر الفعلي، شريط Tools أنحف في الأسفل تحت الصف العادي الكامل: قائمة يساراً وبحث وترجمة وإعدادات ورجوع",
-   "size": 422531
+   "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.20.apk.b64",
+   "sha256": "214194b76604aa8aa4e5804eabba42702b91808669481aa5c63b6a48fbf8e7b4",
+   "notes": "إدخال وحذف وكل المفاتيح المشابهة أحداث حقيقية في Termux والطرفيات، بحث ملفات الهاتف بفهرسة خلفية لا تتشنج ونتائج متعددة قابلة للتمرير، Ω بجوار المسافة والمطوّل فاصلة، 😊 في الشريط السفلي، ضغطة ثانية تخفي اللوحة وTools يخفي الشريط وحده",
+   "size": 434819
   }
  }
 }
