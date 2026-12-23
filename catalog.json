@@ -49,12 +49,12 @@
   },
   "keyboard_kadripro": {
    "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
-   "version": "0.4.20",
+   "version": "0.4.21",
    "package": "com.kadripro.keyboard",
    "type": "android",
-   "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.20.apk.b64",
-   "sha256": "214194b76604aa8aa4e5804eabba42702b91808669481aa5c63b6a48fbf8e7b4",
-   "notes": "إدخال وحذف وكل المفاتيح المشابهة أحداث حقيقية في Termux والطرفيات، بحث ملفات الهاتف بفهرسة خلفية لا تتشنج ونتائج متعددة قابلة للتمرير، Ω بجوار المسافة والمطوّل فاصلة، 😊 في الشريط السفلي، ضغطة ثانية تخفي اللوحة وTools يخفي الشريط وحده",
+   "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.21.apk.b64",
+   "sha256": "1d71875ef7c5b2f70a60a18c9e8befebaf7faac7996efadf07a4b1a9fb9738d7",
+   "notes": "إصلاح خطأ الإصدارات: نسخة التطبيق الحالية تُقرأ من مدير الحزم لا من رقم يدوي بقي 0.4.18 فعرض التحديث نفسه بلا نهاية، وتحليل الكتالوج يختار أحدث بند مهما كان ترتيبه؛ ويشمل إدخالاً وحذفاً حقيقيين في Termux وبحث ملفات الهاتف وΩ بجوار المسافة",
    "size": 434819
   }
  }
