@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "apps": {
     "cinemakadripro": {
       "name": "CinemaKadripro",
-      "version": "0.55.13",
+      "version": "0.55.15",
       "package": "CinemaKadripro",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.13_all.ipk.b64",
-      "sha256": "f269cce13fb06fdbbb4258911fc9bd60891616f4eb17115136d3a953beb3202f",
-      "notes": "بطاقات أطفال Knowledge Kids وKidoodle.TV وHappyKids، ويكي كورس، France 24 العربية، TED بترجمة عربية، NASA+، فرجة المغربية، Viu مجاني بإعلانه، قنوات TV5 الحية في الباقة الفرنسية",
-      "size": 1350782
+      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/CinemaKadripro_0.55.15_all.ipk.b64",
+      "sha256": "3e49a097b45aa2153f018c729600da7c0ca31f63a21c5b2ec757708cdfd98641",
+      "notes": "الأصفر أثناء التشغيل يضيف/يزيل القناة أو الفيلم أو الحلقة الحالية من المفضلة بضغطة واحدة مع رسالة ونجمة في الشريط، في كل المشغلات والبطاقات الخاصة وقائمة 9",
+      "size": 1353816
     },
     "multiportalkadripro": {
       "name": "MultiPortalKadripro",
