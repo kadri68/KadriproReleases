@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "apps": {
     "cinemakadripro": {
       "name": "CinemaKadripro",
@@ -49,13 +49,13 @@
     },
     "keyboard_kadripro": {
       "name": "keyboard_kadripro — لوحة مفاتيح قادري برو (Android)",
-      "version": "0.4.22",
+      "version": "0.4.41",
       "package": "com.kadripro.keyboard",
       "type": "android",
-      "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/keyboard_kadripro_0.4.22.apk.b64",
-      "sha256": "537f8d4edc3894144d2b7eaf644809082ce7a36fe34a6e63a8f14e55c54a240f",
-      "notes": "إدخال بحسب الحقل: بحث Google Play يبحث ويدفع الكلمات، والرسالة تنزل سطراً، وTermux ينفّذ؛ فاصلة صغيرة فوق Ω وإيموجي صغيرة فوق النقطة والمطوّل يفتحها؛ outlook بدل hotmail؛ نتائج البحث تمرير أفقي لمسارات الملفات الطويلة",
-      "size": 434819
+      "apk_url": "https://github.com/kadri68/KadriproReleases/releases/download/keyboard_kadripro-0.4.41/keyboard_kadripro-0.4.41.apk",
+      "sha256": "49f5263095c3b5dd4447d49e496856307024879e7c4d8a2645e39e0b3737b5cc",
+      "notes": "ترجمة محلية داخل الهاتف بلا إنترنت (نموذجا العربية والفرنسية يُنزَّلان مرة واحدة من الإعدادات، الشبكة أولاً والمحلية عند الفشل)؛ مصادر ترجمة شبكية متعددة بسباق متوازٍ؛ كرة أرضية على زر الحافظة ومطوّله قائمة الحافظة والبحث والترجمة؛ قواميس ثرية عربي وفرنسي وإنجليزي وفصل الكلمات المتلاصقة؛ بحث بمحتوى الملفات؛ محرر مظهر بمعاينة حية",
+      "size": 14819692
     }
   }
 }
