@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "apps": {
     "cinemakadripro": {
       "name": "CinemaKadripro",
@@ -12,12 +12,12 @@
     },
     "multiportalkadripro": {
       "name": "MultiPortalKadripro",
-      "version": "2.9.6",
+      "version": "2.9.8",
       "package": "MultiPortalPlayer",
-      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/MultiPortalKadripro_2.9.6_all.ipk.b64",
-      "sha256": "f98299b417e92aea814fc4f83676c79a74f20d19f9e89c9ee209fc57b044fe19",
-      "notes": "لوحة قادري 1.2.6: المؤشر على QR الهاتف عند الفتح، نافذة QR ثلاثون ثانية، حذف السجل بالواحد",
-      "size": 362568
+      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/MultiPortalKadripro_2.9.8_all.ipk.b64",
+      "sha256": "590e67b33cab9195dd39adfe190808ecbe585ade986cafcc386e25da5452ef52",
+      "notes": "المؤشر يرتكز على القناة العاملة عند يمين وعلى السابقة عند يسار أثناء التشغيل",
+      "size": 363046
     },
     "kadrikeyboard": {
       "name": "KadriKeyboard — لوحة مفاتيح قادري",
