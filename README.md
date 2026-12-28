@@ -13,6 +13,7 @@
 | KadriKeyboard — لوحة مفاتيح قادري | 1.2.6 | [`packages/KadriKeyboard_1.2.6_all.ipk.b64`](packages/KadriKeyboard_1.2.6_all.ipk.b64) |
 | Kadripro IPK Vault — خزنة قادري | 0.6.6 | [`packages/KadriproIPKVault_0.6.6_all.ipk.b64`](packages/KadriproIPKVault_0.6.6_all.ipk.b64) |
 | M3UChecker (Android) | 1.3 | [`packages/M3UChecker_1.3.apk.b64`](packages/M3UChecker_1.3.apk.b64) |
+| FTP Kadri — FTP قادري (Android) | 1.3.3 | [`packages/FTP-Kadri_1.3.3.apk.b64`](packages/FTP-Kadri_1.3.3.apk.b64) |
 | keyboard_kadripro — لوحة مفاتيح قادري برو (Android) | 0.4.41 | [keyboard_kadripro-0.4.41.apk](https://github.com/kadri68/KadriproReleases/releases/download/keyboard_kadripro-0.4.41/keyboard_kadripro-0.4.41.apk) |
 
 ## ملفات الكتالوج
