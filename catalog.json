@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "apps": {
     "cinemakadripro": {
       "name": "CinemaKadripro",
@@ -66,6 +66,15 @@
       "sha256": "8829bcebe0ebd0064724d18b03e9d5492cdedadb247a769f9e5dfc71860c2ead",
       "notes": "خادم وعميل FTP للهاتف والتلفاز: تصفح ونسخ وقص ولصق ملفات ومجلدات بين الرسيفر والحاسوب والهاتف والتلفاز في شبكة البيت، نقل مباشر بين الأجهزة وفحص شبكة — حزمة APK مرمّزة base64، فكّها قبل التثبيت، وFTP عادي لشبكة البيت فقط",
       "size": 111415
+    },
+    "kadriprolivetranslator": {
+      "name": "Kadripro LiveTranslator — مترجم قادري المباشر",
+      "version": "0.2.5",
+      "package": "KadriproLiveTranslator",
+      "ipk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/KadriproLiveTranslator_0.2.5_all.ipk.b64",
+      "sha256": "b79116fe879ec20d1c7e123bc6c66e48a9dfdda8c0cedc5bebf78db006b621db",
+      "notes": "ترجمة حية لكلام القنوات والأفلام إلى عربية كبيرة بضغط مطول على SUBTITLE، سلسلة مجانية Gemini ثم Groq ثم Cloudflare بمفاتيح المستعمل، تأخير صادق نحو 17-25 ثانية لا لحظي — حزمة IPK مرمّزة base64، فكّها قبل التثبيت",
+      "size": 26864
     }
   }
 }
