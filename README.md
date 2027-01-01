@@ -18,6 +18,7 @@
 | Kadripro LiveTranslator — مترجم قادري المباشر | 0.2.5 | [`packages/KadriproLiveTranslator_0.2.5_all.ipk.b64`](packages/KadriproLiveTranslator_0.2.5_all.ipk.b64) |
 | Kadripro Universal Studio — استوديو قادري الشامل (Android) | 2.1 | [`packages/Kadripro-Universal-Studio_2.1.apk.b64`](packages/Kadripro-Universal-Studio_2.1.apk.b64) |
 | FTP Kadri Astra — FTP قادري أسترا (Android) | 0.1.0-astra | [`packages/FTP-Kadri-Astra_0.1.0-astra.apk.b64`](packages/FTP-Kadri-Astra_0.1.0-astra.apk.b64) |
+| FTP Kadri Astra — FTP قادري أسترا (Windows) | 0.1.0 | [FTP-Kadri-Astra-Windows.exe](https://github.com/kadri68/KadriproReleases/releases/download/ftp-kadri-astra-windows-0.1.0/FTP-Kadri-Astra-Windows.exe) |
 
 ## ملفات الكتالوج
 

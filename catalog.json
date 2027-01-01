@@ -94,7 +94,10 @@
       "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/FTP-Kadri-Astra_0.1.0-astra.apk.b64",
       "sha256": "0a0c313104a7bc982c4890c7a0c74644167c29499b5bda34938a27487b3eafd2",
       "notes": "إعادة بناء مقارنة من أسترا لـFTP قادري بنفس الخدمات: خادم وعميل أجهزة ونقل مباشر وحافظة وفحص شبكة للهاتف والتلفاز، جرّبها الأستاذ محمد وتتعايش مع FTP قادري الحالية دون استبدالها، موقعة بمفتاح قادري الرسمي نفسه. FTP عادي بلا تشفير لشبكة البيت فقط. حزمة APK مرمّزة base64، فكّها قبل التثبيت",
-      "size": 299629
+      "size": 299629,
+      "windows_url": "https://github.com/kadri68/KadriproReleases/releases/download/ftp-kadri-astra-windows-0.1.0/FTP-Kadri-Astra-Windows.exe",
+      "windows_sha256": "c083a21e38ce3fb89392c4839d7c05346e103f43a9084a01664df44173497109",
+      "windows_size": 30891008
     }
   }
 }
