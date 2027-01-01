@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "apps": {
     "cinemakadripro": {
       "name": "CinemaKadripro",
@@ -75,6 +75,26 @@
       "sha256": "b79116fe879ec20d1c7e123bc6c66e48a9dfdda8c0cedc5bebf78db006b621db",
       "notes": "ترجمة حية لكلام القنوات والأفلام إلى عربية كبيرة بضغط مطول على SUBTITLE، سلسلة مجانية Gemini ثم Groq ثم Cloudflare بمفاتيح المستعمل، تأخير صادق نحو 17-25 ثانية لا لحظي — حزمة IPK مرمّزة base64، فكّها قبل التثبيت",
       "size": 26864
+    },
+    "kadripro_universal_studio": {
+      "name": "Kadripro Universal Studio — استوديو قادري الشامل (Android)",
+      "version": "2.1",
+      "package": "com.buddyapps.kadriprostudio",
+      "type": "android",
+      "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/Kadripro-Universal-Studio_2.1.apk.b64",
+      "sha256": "3d38556bd22c5ee1ec6d499ec282c1189e15dd3192a29c159361dc6007d2dc47",
+      "notes": "تحكم في رسيفر Enigma2 من الهاتف عبر OpenWebif: معاينة الشاشة وريموت وتحرير الباقات والقنوات بنقل وتسمية ونسخ وحذف بتأكيد، أربعة ثيمات قادري وواجهة ثنائية الإنجليزية افتراضية وتحديث ذاتي من هذا الكتالوج — جرّبها الأستاذ محمد على هاتفه ورسيفره. من كان عنده 2.0 بتوقيع آخر يحذفها مرة ثم يثبّت 2.1 نظيفة. حزمة APK مرمّزة base64، فكّها قبل التثبيت",
+      "size": 79080
+    },
+    "ftp_kadripro_astra": {
+      "name": "FTP Kadri Astra — FTP قادري أسترا (Android)",
+      "version": "0.1.0-astra",
+      "package": "com.kadripro.astra",
+      "type": "android",
+      "apk_url": "https://raw.githubusercontent.com/kadri68/KadriproReleases/main/packages/FTP-Kadri-Astra_0.1.0-astra.apk.b64",
+      "sha256": "0a0c313104a7bc982c4890c7a0c74644167c29499b5bda34938a27487b3eafd2",
+      "notes": "إعادة بناء مقارنة من أسترا لـFTP قادري بنفس الخدمات: خادم وعميل أجهزة ونقل مباشر وحافظة وفحص شبكة للهاتف والتلفاز، جرّبها الأستاذ محمد وتتعايش مع FTP قادري الحالية دون استبدالها، موقعة بمفتاح قادري الرسمي نفسه. FTP عادي بلا تشفير لشبكة البيت فقط. حزمة APK مرمّزة base64، فكّها قبل التثبيت",
+      "size": 299629
     }
   }
 }
